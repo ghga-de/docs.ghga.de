@@ -26,7 +26,7 @@ This statement contains a stable URL to the study. This link and the study will 
     - <code class="acc"><span class="acc-year">{year}</span></code>: the year in which the metadata were accessioned (two digits)
     - <code class="acc"><span class="acc-random">{random}</span></code>: a randomly assigned code
     - <code class="acc"><span class="acc-version">{version}</span></code>: the version of the study
-    - <code class="acc"><span class="acc-suffix">{alias}}</span></code>: the part that identifies the dataset (a random code after `DS`) or the metadata entry (the alias you gave it in your submission)
+    - <code class="acc"><span class="acc-suffix">{alias}</span></code>: the part that identifies the dataset (a random code after `DS`) or the metadata entry (the alias you gave it in your submission)
 
     When citing your data, always use the study accession.
 
