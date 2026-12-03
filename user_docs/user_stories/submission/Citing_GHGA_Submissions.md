@@ -13,7 +13,9 @@ To reference a study included in the GHGA Archive in publications or other media
 
 This statement contains a stable URL to the study. This link and the study will be maintained and can both be cited.
 
-!!! info "Structure of GHGA accessions"
+### Structure of GHGA Accessions
+
+!!! info 
 
     GHGA assigns persistent identifiers to studies, datasets and experimental metadata. The study accession is the top-level namespace: all other accessions of a study start with it.
 
