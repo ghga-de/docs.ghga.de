@@ -9,7 +9,7 @@ To reference a study included in the GHGA Archive in publications or other media
 
 !!! note "Data Availability Statement"
 
-      The data generated in this study are available via controlled access in the German Human Genome-Phenome Archive (GHGA, [data.ghga.de](https://data.ghga.de)) under the GHGA Accession https://data.ghga.de/study/GHGAS12079965883832. Further details, including the data access policy for the study, can be found there.
+      The data generated in this study are available via controlled access in the German Human Genome-Phenome Archive (GHGA, [data.ghga.de](https://data.ghga.de)) under the GHGA Accession https://data.ghga.de/study/GHGA.26.A7B.1. Further details, including the data access policy for the study, can be found there.
 
 This statement contains a stable URL to the study. This link and the study will be maintained and can both be cited.
 
