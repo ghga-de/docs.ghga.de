@@ -53,7 +53,7 @@ The DPC is available for review on the [DPC preparation page](user_stories/submi
 
 ### How should I publicly reference my data deposition in GHGA?
 
-Data depositions should be referenced via the Study Accession (e.g. `GHGAS12079965883832`). To unify how data is referenced, please always use the [recommended **data availability statement**](user_stories/submission/Citing_GHGA_Submissions.md#data-availability-statement).
+Data depositions should be referenced via the Study Accession (e.g. `GHGAS12079965883832` or `GHGA.26.A7B.1`). To unify how data is referenced, please always use the [recommended **data availability statement**](user_stories/submission/Citing_GHGA_Submissions.md#data-availability-statement). For how GHGA accessions are built, including the format used before November 2026, see [Structure of GHGA Accessions](user_stories/submission/Citing_GHGA_Submissions.md#structure-of-ghga-accessions).
 
 ### Can reviewers access my data during the peer-review process anonymously?
 

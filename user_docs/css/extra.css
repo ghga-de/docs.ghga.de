@@ -44,3 +44,10 @@
     --md-text-font: "Lexend";
     --md-code-font: "RobotoMono";
 }
+
+/* Colour-coded parts of GHGA accessions (Citing GHGA & Journal Requirements) */
+.md-typeset code.acc     { white-space: nowrap; }
+.md-typeset .acc-year    { color: #7B1FA2; }
+.md-typeset .acc-random  { color: #A35300; }
+.md-typeset .acc-version { color: #2E7D32; }
+.md-typeset .acc-suffix  { color: #00727F; }
