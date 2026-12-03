@@ -23,7 +23,7 @@ The GHGA metadata model aims at facilitating comprehensive submissions that maxi
 
 Every entity you define in the submission spreadsheet — an Individual, a Sample, an Experiment, and so on — is identified by an **alias**: a short, submitter-chosen name that only needs to be unique within your submission. Aliases are what connect entities to one another: for example, a Sample row references the alias of the Individual it was collected from, and an Experiment row references the aliases of the Sample and Experiment Method it uses. The same mechanism links Research Data Files and Process Data Files to the rest of the metadata, and, separately, it is also how the files you upload are matched to their metadata: the file alias must match the actual uploaded file name.
 
-Keeping aliases exactly consistent across all sheets is essential, since mismatched aliases are one of the most common causes of validation errors. It is worth double-checking them before sending a submission to the GHGA Helpdesk. Please also ensure that aliases, especially those identifying a Sample or Individual, do not contain any personal information, for example birth dates, initials or actual names.
+Keeping aliases exactly consistent across all sheets is essential, since mismatched aliases are one of the most common causes of validation errors. It is worth double-checking them before sending a submission to the GHGA Helpdesk. Please also ensure that aliases, especially those identifying a Sample or Individual, do not contain any personal information, for example birth dates, initials or actual names. This is particularly important because aliases become part of the persistent GHGA accession of each metadata entry (see [Structure of GHGA Accessions](Citing_GHGA_Submissions.md#structure-of-ghga-accessions)).
 
 ### 1. Research Metadata
 To provide a streamlined submission of metadata, the model is designed to closely resemble a bottom-up omics experiment:
@@ -137,7 +137,7 @@ The GHGA Data Steward assists in case of any questions about the GHGA metadata s
 
   ![Flowchart with icons showing the GHGA metadata validation process: Contact Data Steward, GHGA Transpiler, GHGA Validator, and Report & Recommendations – as described in the text above.](../../assets/img/User_stories_Submitting_Data_Data_Prep_Validation.png){ width="800" }
 
-Once the submission passes validation, GHGA generates stable accession identifiers that can be used to reference the data deposited in GHGA.
+Once the submission passes validation, GHGA generates stable accession identifiers that can be used to reference the data deposited in GHGA. How these accessions are built is explained in [Structure of GHGA Accessions](Citing_GHGA_Submissions.md#structure-of-ghga-accessions).
 
 ## Metadata Publication on the Data Portal
 Once the files are deposited and the metadata has passed validation, the submission is finalized, but the data is not yet findable on the [**GHGA Data Portal**](https://data.ghga.de/). Publication does not have to happen right away — to make a submission's metadata publicly available and enable Data Access Requests for the associated data, simply notify the GHGA Helpdesk whenever you are ready to do so.
