@@ -2,6 +2,14 @@
 
 Welcome to the GHGA User Documentation. On these pages you will find relevant information on services provided by [GHGA - the German Human Genome-Phenome Archive](https://www.ghga.de). 
 
+!!! tip "Reduced Staff Availability over the Holidays 🎄"
+
+    During the Christmas break from **December 23rd, 2026 to January 3rd, 2027**, the [GHGA Helpdesk](mailto:helpdesk@ghga.de) will only be checked sporadically. We will reply to your request as soon as possible – thank you very much for your patience.
+
+    Season's greetings and best wishes for the New Year! ☀️
+
+    *Your GHGA Team*
+
 --8<-- "submission_limitations.md"
 
 ## Getting Started - User Stories
